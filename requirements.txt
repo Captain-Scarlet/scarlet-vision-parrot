@@ -1,0 +1,4 @@
+# Scarlet Vision Parrot requirements
+opencv-python
+numpy
+matplotlib
